@@ -1,0 +1,72 @@
+[
+  {
+    "id": "m1",
+    "item": "Roasted Tomato Crostini",
+    "category": "appetizer",
+    "price": 8,
+    "costPerServing": 2.2
+  },
+  {
+    "id": "m2",
+    "item": "Truffle Arancini",
+    "category": "appetizer",
+    "price": 9,
+    "costPerServing": 2.8
+  },
+  {
+    "id": "m3",
+    "item": "Coffee-Rubbed Brisket",
+    "category": "main",
+    "price": 24,
+    "costPerServing": 8.9
+  },
+  {
+    "id": "m4",
+    "item": "Lemon Herb Chicken",
+    "category": "main",
+    "price": 22,
+    "costPerServing": 7.4
+  },
+  {
+    "id": "m5",
+    "item": "Charred Broccolini",
+    "category": "side",
+    "price": 7,
+    "costPerServing": 2.6
+  },
+  {
+    "id": "m6",
+    "item": "Wild Mushroom Risotto",
+    "category": "side",
+    "price": 8,
+    "costPerServing": 3.1
+  },
+  {
+    "id": "m7",
+    "item": "Basque Cheesecake Cups",
+    "category": "dessert",
+    "price": 6,
+    "costPerServing": 2.1
+  },
+  {
+    "id": "m8",
+    "item": "Chocolate Pot de Creme",
+    "category": "dessert",
+    "price": 7,
+    "costPerServing": 2.5
+  },
+  {
+    "id": "m9",
+    "item": "Citrus Mint Spritzer",
+    "category": "beverage",
+    "price": 4,
+    "costPerServing": 1.1
+  },
+  {
+    "id": "m10",
+    "item": "Smoked Rosemary Old Fashioned",
+    "category": "beverage",
+    "price": 12,
+    "costPerServing": 3.8
+  }
+]

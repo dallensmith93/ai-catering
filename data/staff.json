@@ -1,0 +1,83 @@
+[
+  {
+    "id": "s1",
+    "name": "Maya Chen",
+    "role": "Chef",
+    "skills": ["hot-line", "leadership", "prep"],
+    "hourlyRate": 42,
+    "maxGuestsPerShift": 220,
+    "bookedEvents": []
+  },
+  {
+    "id": "s2",
+    "name": "Diego Ramirez",
+    "role": "Chef",
+    "skills": ["hot-line", "grill", "prep"],
+    "hourlyRate": 38,
+    "maxGuestsPerShift": 180,
+    "bookedEvents": []
+  },
+  {
+    "id": "s3",
+    "name": "Olivia Brooks",
+    "role": "Server",
+    "skills": ["service", "banquets"],
+    "hourlyRate": 24,
+    "maxGuestsPerShift": 80,
+    "bookedEvents": []
+  },
+  {
+    "id": "s4",
+    "name": "Jordan Patel",
+    "role": "Server",
+    "skills": ["service", "leadership"],
+    "hourlyRate": 25,
+    "maxGuestsPerShift": 90,
+    "bookedEvents": []
+  },
+  {
+    "id": "s5",
+    "name": "Avery Singh",
+    "role": "Server",
+    "skills": ["service", "setup"],
+    "hourlyRate": 22,
+    "maxGuestsPerShift": 70,
+    "bookedEvents": []
+  },
+  {
+    "id": "s6",
+    "name": "Noah Martinez",
+    "role": "Server",
+    "skills": ["service", "banquets"],
+    "hourlyRate": 23,
+    "maxGuestsPerShift": 75,
+    "bookedEvents": []
+  },
+  {
+    "id": "s7",
+    "name": "Sofia Adams",
+    "role": "Bartender",
+    "skills": ["bar", "service"],
+    "hourlyRate": 29,
+    "maxGuestsPerShift": 120,
+    "bookedEvents": []
+  },
+  {
+    "id": "s8",
+    "name": "Ethan Flores",
+    "role": "Bartender",
+    "skills": ["bar", "cocktails"],
+    "hourlyRate": 31,
+    "maxGuestsPerShift": 140,
+    "bookedEvents": []
+  },
+  {
+    "id": "s9",
+    "name": "Grace Kim",
+    "role": "Coordinator",
+    "skills": ["leadership", "service", "logistics"],
+    "hourlyRate": 35,
+    "maxGuestsPerShift": 250,
+    "bookedEvents": []
+  }
+]

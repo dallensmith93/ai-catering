@@ -1,0 +1,50 @@
+[
+  {
+    "id": "evt-1001",
+    "name": "Spring Tech Launch",
+    "client": "Northstar Robotics",
+    "date": "2026-03-21",
+    "startTime": "2026-03-21T17:00:00",
+    "durationHours": 5,
+    "guestCount": 120,
+    "serviceStyle": "stations",
+    "menuItemIds": ["m1", "m3", "m5", "m7", "m9"],
+    "bufferPercent": 10,
+    "complexity": 6,
+    "seasonalDemand": 14,
+    "fixedCosts": 650,
+    "venue": "Denver Design Foundry"
+  },
+  {
+    "id": "evt-1002",
+    "name": "Mountain Wedding Reception",
+    "client": "Harper + Ellis",
+    "date": "2026-03-28",
+    "startTime": "2026-03-28T15:30:00",
+    "durationHours": 7,
+    "guestCount": 180,
+    "serviceStyle": "plated",
+    "menuItemIds": ["m2", "m4", "m6", "m8", "m10"],
+    "bufferPercent": 12,
+    "complexity": 9,
+    "seasonalDemand": 18,
+    "fixedCosts": 1100,
+    "venue": "Aspen Ridge Lodge"
+  },
+  {
+    "id": "evt-1003",
+    "name": "Board Retreat Lunch",
+    "client": "Pine Peak Capital",
+    "date": "2026-04-02",
+    "startTime": "2026-04-02T11:00:00",
+    "durationHours": 3,
+    "guestCount": 60,
+    "serviceStyle": "dropoff",
+    "menuItemIds": ["m1", "m4", "m8", "m9"],
+    "bufferPercent": 8,
+    "complexity": 3,
+    "seasonalDemand": 8,
+    "fixedCosts": 220,
+    "venue": "Pine Peak HQ"
+  }
+]
